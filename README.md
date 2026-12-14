@@ -1,9 +1,26 @@
-# 💫 About Me:
-👋 Hi, I'm Antoine<br><br>I'm a full-stack developer based in Paris, passionate about building modern, efficient, and scalable web applications. I work primarily with Next.js, Node.js, and cloud-ready architectures, and I love turning ideas into clean, robust, and usable products.<br><br>🚀 What I Do<br>- I build dynamic websites, SaaS applications, and scalable backends.<br>- I also work on embedded systems, especially as part of the Vinci Eco Drive engineering project.<br>- I combine software engineering with performance and energy-efficiency, both in code and hardware systems.<br><br>🧠 Technical Skills<br>- Languages: JavaScript, TypeScript, SQL, Python (for data)<br>- Frameworks / Tools: Next.js, Node.js, Express, React, Tailwind<br>- Databases: MongoDB and cloud-based storage solutions<br>- Cloud / DevOps: CI/CD, lightweight containerized deployments<br>- Embedded systems: microcontrollers (ESP32), sensors, telemetry, real-time monitoring<br><br>💡 What Drives Me<br>- Innovation — solving real problems through smart engineering<br>- Efficiency — building systems that are high-performance and energy-aware<br>- Continuous learning — from web frameworks to embedded systems and data science<br>- Impact — creating tools people actually use<br><br>🔧 Notable Projects<br>- Vinci Eco Drive — engineering efficient vehicles and building telemetry systems<br>- Full-stack web apps — from prediction games to internal management tools<br>- Personal side-projects — exploring new technologies and improving developer experience<br><br>📬 Get in Touch<br>GitHub: @Antoine-92<br>Email / LinkedIn: antoine.richard38@gmail.com
+# Antoine
 
+Full-stack developer in Paris. I build web apps and the tools around them.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/antoinerichardfr) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:antoine.richard38@gmail.com) 
+## Vinci Eco Drive
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+Software for a student team that designs energy-efficient vehicles:
+
+- **Team web app** for time slots, fabrication, orders and reimbursements (Next.js, MongoDB)
+- **Single sign-on** across the team's apps, with Supabase Auth as the OIDC provider
+- **Server as code**: provisioning, deployments and backups with Ansible and Docker
+- **Telemetry** from the vehicle, on ESP32
+
+## Claude Code plugins
+
+Three plugins that take an idea to a reviewed pull request:
+
+- **Preflight** interviews you about the idea and writes build-ready specs
+- **Design Studio** sets the art direction and turns it into a design system
+- **Build Studio** builds one story at a time, with a plan approval step, checks and review
+
+## Stack
+
+TypeScript · Next.js · React · Tailwind · Supabase · MongoDB · Docker · Ansible · Python
+
+<sub>Most of this work lives in private repositories.</sub>
